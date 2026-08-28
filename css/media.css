@@ -1,0 +1,153 @@
+
+
+   /* sm */
+   @media  screen and (min-width: 640px) {
+         
+   
+    .main-section .left-part .hero-links .button-link{
+      padding: 16 32px;
+  
+   }
+  
+   .main-section .right-part .active-players{
+      
+    padding: 24px;
+  }
+  }
+  
+  
+  /* md */
+  @media  screen and (min-width: 768px) { 
+  
+      
+  
+         .main-section .hero-content p {
+  
+          margin-right: 0;
+          margin-left: 0;
+         }
+  
+            
+        .main-section .right-part .img img {
+          height: 384px; 
+        }       
+
+
+        #what-we-do  {
+
+
+          padding-top: 96px;
+          padding-bottom: 96px;
+        
+          .title {
+
+            margin-bottom: 48px;
+          }
+          .title .first{
+         
+              font-size: 16px;
+              line-height: 24px;
+              
+          }
+          
+          
+            .title  h2 {
+                
+              font-size: 36px;
+              
+              line-height: 40px;
+
+            }
+
+
+            .title .second {
+       
+              font-size: 34px;
+              line-height: 38px;
+             }
+
+             .row .item .icon{
+        
+              margin-bottom: 16px;
+              width: 64px;
+              height: 64px;
+              font-size: 24px;
+          }
+     
+        }
+
+
+
+         #our-team  {
+
+
+          padding-top: 96px;
+          padding-bottom: 96px;
+        
+          .title {
+
+            margin-bottom: 48px;
+          }
+       
+          
+           
+
+
+            
+            }
+   
+  }
+  
+  
+  /* lg */
+  @media  screen and (min-width: 1024px) {
+  
+      .main-section .left-part .hero-content h1 { 
+  
+          font-size: 60px;
+          line-height: 75px;
+         }
+  
+         .main-section .left-part p{
+          color: #D1D5DC;
+          font-size: 16px;
+          
+          line-height: 26px;
+         }
+      
+  
+         .main-section .right-part .img {
+          margin-top: 0;
+         }
+    
+
+         #what-we-do  {
+
+         .title  h2 {
+                
+          font-size: 48px;
+          
+          line-height: 48px;
+
+        }
+
+
+        .title .second {
+       
+          font-size: 48px;
+          line-height: 48px;
+         }
+  }
+  }  
+  
+  /* xl */
+  @media  screen and (min-width: 1280px) {
+  }
+  
+  
+  
+  
+  /* xxl */
+  @media  screen and (min-width: 1536px) {
+      
+  }
