@@ -430,6 +430,8 @@ h1, h2, h3 ,h4, h5, h6{
  
  .animation-logos {
   padding: 80px 0;
+  margin-right: 24px;
+  margin-left: 24px;
 
   &::after{
 
@@ -447,7 +449,57 @@ h1, h2, h3 ,h4, h5, h6{
     transparent 70%
   );
   }
- 
+   
+  .top-logos .right-fade{
+
+    right: 0;
+    bottom: 0;
+    background: linear-gradient(to right, transparent, oklch(21% .034 264.665));
+   
+    border-radius: 5px;
+    width: 128px;
+    height: 96px;
+
+  }
+
+
+  .top-logos .left-fade{
+
+    left: 0;
+    bottom: 0;
+    background: linear-gradient(to left, transparent, oklch(21% .034 264.665));
+   
+    border-radius: 5px;
+    width: 128px;
+    height: 96px;
+
+  }
+
+
+  .bottom-logos .right-fade{
+
+    right: 0;
+    bottom: 0;
+    background: linear-gradient(to right, transparent, oklch(21% .034 264.665));
+   
+    border-radius: 5px;
+    width: 128px;
+    height: 96px;
+
+  }
+
+
+  .bottom-logos .left-fade{
+
+    left: 0;
+    bottom: 0;
+    background: linear-gradient(to left, transparent, oklch(21% .034 264.665));
+   
+    border-radius: 5px;
+    width: 128px;
+    height: 96px;
+
+  }
 
   .img{
 
@@ -570,25 +622,36 @@ h1, h2, h3 ,h4, h5, h6{
     
    .row .item  h3 {  
 
-    font-size: 19px;
-    line-height: 27px;
+    font-size: 20px;
+    line-height: 28px;
     font-weight: 700;
-    counter-reset: var(--white);
+    color: var(--white);
    }
-   .row .item  span {
+
+   .row .item .name {
+     
     transform: rotate(90deg);
+    
+
+   }
+
+   .row .item  span {
+  
     
     font-size: 17px;
     font-weight: 700;
     line-height: 26px;
 }
+
+.row .item  .content-item {  
+
+   bottom: 0;
+
+}
+
       
 
-.row .item  .content-item{
 
-  bottom:0;
-  left: 0;
-}
   
     
      
